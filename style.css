@@ -390,3 +390,39 @@ body{width:1200px;background:#fff}
 @media print{.actions,#notice{display:none!important}
 }
 
+
+
+.pricearea{display:block;font-variant-numeric:tabular-nums}
+.pricearea .parts,.pricearea .totalline{display:flex;justify-content:space-between;align-items:center;font-size:clamp(12.5px,1vw,14px);gap:4px;line-height:1.55;margin:4px 0;text-align:left;flex-wrap:nowrap}
+.pricearea strong{color:var(--ink);font-weight:750;white-space:nowrap}
+.pricearea .totalline{margin:8px 0 0;padding-top:8px;border-top:1px solid var(--rule);font-weight:800;font-size:15px}
+.pricearea .cost{margin:7px 0 0;display:flex;align-items:baseline;color:var(--blue);font-size:clamp(22px,1.95vw,29px);gap:6px;line-height:1.45}
+.cost i{display:inline-flex;font:700 12px Georgia;align-items:center;justify-content:center;border:1px solid currentColor;width:16px;height:16px;border-radius:100%;align-self:center;color:#506480}
+.cost:hover i{background:var(--blue);color:white}
+.credits{max-width:min(94vw,490px)}
+.bill{padding:0 24px 28px;font-size:15px}
+.bill div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:10px 0}
+.bill p{font-size:14px;color:var(--muted);margin:18px 0 5px}
+.bill b{color:var(--blue);font-size:20px}
+@media(max-width:980px){.pricearea .parts,.pricearea .totalline{font-size:14px}.pricearea .cost{font-size:27px}}
+@media(max-width:490px){.bill{padding:0 16px 21px;font-size:13px}.bill b{font-size:17px}}
+
+@media screen and (min-width:1170px) {
+ .shell{width:min(94%,1470px)}
+ .grid.five{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.3vw,23px)}
+ .five .gallery{aspect-ratio:1.38}
+ .five .features{grid-template-columns:.73fr 1.08fr 1.3fr}
+ .five .feature span{font-size:clamp(11.5px,.9vw,13px)}
+ .five .pricearea .parts{font-size:clamp(12px,.95vw,14px)}
+ .five .loc{font-size:clamp(12px,.95vw,14px)}
+ .five .pricearea .cost{font-size:clamp(22px,1.9vw,28px)}
+}
+@media screen and (min-width:981px) and (max-width:1169px){
+ .grid.five{grid-template-columns:repeat(6,1fr);gap:30px 20px}
+ .grid.five article{grid-column:span 2}
+ .grid.five article:nth-child(4){grid-column:2/4}
+}
+@media screen and (min-width:591px) and (max-width:980px){
+ .grid.five article:last-child{grid-column:1/-1;width:calc((100% - 23px)/2);justify-self:center}
+}
+@media print{.grid.five{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.five .feature span,.five .pricearea .parts,.five .loc{font-size:11px}.five .features{grid-template-columns:.72fr 1fr 1.25fr}.five .pricearea .cost{font-size:21px}}
